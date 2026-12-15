@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- Metadatos básicos: codificación de caracteres y título en la pestaña del navegador -->
+  <meta charset="UTF-8">
+  <title>Escuela de Código</title>
+  <!-- Enlace al archivo externo de estilos CSS -->
+  <link rel="stylesheet" href="estilosp1.css">
+</head>
+<body>
+
+  <!-- CABECERA PRINCIPAL -->
+  <header>
+    <h1>Escuela de Código</h1>
+  </header>
+
+  <!-- BARRA DE NAVEGACIÓN -->
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#sobre-nosotros">Sobre nosotros</a>
+    <a href="#proyectos">Proyectos</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main>
+
+    <section id="sobre-nosotros">
+      <h2>Sobre nosotros</h2>
+
+      <article>
+        <h3>Biografía</h3>
+        <p>
+          Escuela de Código es un programa de aprendizaje diseñado por profesionales de la Agencia Digital de
+          Innovación Pública del Gobierno de la Ciudad de México.
+        </p>
+      </article>
+
+      <!-- Intereses -->
+      <article>
+        <h3>Intereses</h3>
+        <ul>
+          <li>Tecnología</li>
+          <li>Educación</li>
+          <li>Inclusión digital</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- SECCIÓN 2: CONTACTO -->
+    <section id="contacto">
+      <h2>Contacto</h2>
+
+      <form action="#" method="post">
+        <label for="nombre">Nombre completo:</label><br>
+        <input type="text" id="nombre" name="nombre"><br><br>
+
+        <label for="correo">Correo electrónico:</label><br>
+        <input type="email" id="correo" name="correo"><br><br>
+
+        <label for="mensaje">Mensaje:</label><br>
+        <textarea id="mensaje" name="mensaje" rows="4" cols="35"></textarea><br><br>
+
+        <label>Género:</label>
+        <input type="radio" id="masculino" name="genero" value="masculino">
+        <label for="masculino">Masculino</label>
+
+        <input type="radio" id="femenino" name="genero" value="femenino">
+        <label for="femenino">Femenino</label>
+
+        <input type="radio" id="otro" name="genero" value="otro">
+        <label for="otro">Otro</label><br><br>
+
+        <input type="checkbox" id="terminos" name="terminos">
+        <label for="terminos">Acepto los términos y condiciones</label><br><br>
+
+        <!-- Botón envíar -->
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Diseñado por Leobardo Hernández Valdivia 543LB091<strong>Agencia Digital de Innovación Pública</strong> | Escuela de Código ADIP - 2026</p>
+  </footer>
+
+</body>
+</html>

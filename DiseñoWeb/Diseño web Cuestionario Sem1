@@ -1,0 +1,56 @@
+
+Contesta las siguientes preguntas de html:
+¿Qué es el hipertexto?
+a. El hipertexto organiza la información mediante enlaces (links) que permiten saltar de un punto a otro sin tener que leer el contenido de principio a fin en orden secuencial.
+
+¿Cuál es la función principal de un servidor web?
+a. Almacenar y entregar contenido a los clientes.
+
+¿Qué tipo de archivos interpreta principalmente el navegador?
+a. .html, .css, .js
+
+¿Qué rol cumple el navegador web en la experiencia del usuario?
+d. Interpreta y muestra el contenido de las páginas web
+
+¿Qué es el Frontend en desarrollo web?
+a. La parte visual e interactiva que se muestra al usuario.
+
+¿Qué es el Backend en una aplicación web?
+c. La parte del sitio que maneja la lógica del servidor y base de datos.
+
+¿Cuál de los siguientes protocolos permite la comunicación entre un cliente y un servidor web?
+a. HTTPS
+
+¿En qué año y lugar se publicó la primera página web por Tim Berners-Lee?
+c. 1990, CERN
+
+¿Cuál es el propósito de los elementos semánticos en HTML?
+c. Darle significado y estructura lógica al contenido.
+
+Qué significa HTML?
+c. Hyper Text Markup Language
+
++-+-+-+-+-+-+-+-+-+-+-+De este cuestionario solo alcance algunos (Es el de relacionar conceptos)
+
+1. **Define los títulos y subtítulos en la página**
+<h1>` a `<h6>` 
+2. **Crea una lista desordenada (con viñetas)**
+`<ul>` 
+
+3. **Representa una barra de navegación con enlaces internos o externos**
+`<nav>`
+
+4. **Contenedor genérico sin semántica específica**
+`<div>`
+
+5. **Contenedor que representa el contenido principal del documento**
+`<main>`.
+
+6. **Define el pie de una página o sección**
+ `<footer>`.
+
+7. **Área de contenido que se puede usar para agrupaciones temáticas**
+`<section>`.
+
+8. **Se utiliza para crear una fila en una tabla**
+`<tr>` 

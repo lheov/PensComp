@@ -1,0 +1,82 @@
+
+3. Cuestionario Lenguaje CSS3
+
+¿Cómo se agrupan los selectores?
+a. Se separa cada selector con una coma.
+
+¿Cómo se aplica estilos a un elemento con id “demo”?
+c. #demo
+
+¿Cuál es el principal objetivo del diseño web adaptable o responsivo?
+c. Redimensionar, ocultar, reducir o mover contenido para que se ajuste a cualquier tamaño de pantalla.
+
+¿Cuál es el valor correcto para usar un diseño grid en CSS?
+c. display: grid;
+
+¿Cuál es la sintaxis CSS correcta?
+b. body {color: black;}
+
+¿Qué etiqueta HTML se utiliza para definir una hoja de estilo interna?
+c. <style>
+
+¿Qué propiedad se usa para definir un contenedor como Flexbox?
+b. display: flex;
+
+¿Cómo se seleccionan todos los elementos p dentro de un elemento div?
+a. div p
+
+¿Cómo se inserta un comentario en un archivo CSS?
+c. / Esto es un comentario /
+
+¿Qué selector se utiliza para aplicar estilos a un elemento con una clase específica “clase”?
+b. .clase
+
+¿En qué parte de un documento HTML es el lugar correcto para hacer referencia a una hoja de estilo externa?
+a. En la sección <head>
+
+¿Qué propiedad CSS controla el tamaño del texto?
+a. font-size
+
+¿Qué propiedad se usa para controlar el espacio entre el borde de un elemento y su contenido?
+b. padding
+
+¿Qué pseudoclase se utiliza para aplicar estilo cuando el mouse pasa sobre un enlace?
+c. :hover
+
+¿Cómo se agrega un color de fondo para todos los elementos <h1>?
+a. h1 {background-color:#FFFFFF;}
+
+¿Cuál es el orden correcto del modelo de caja desde el contenido hacia afuera?
+a. Contenido - Padding - Borde - Margen
+
+¿Cuál es el HTML correcto para hacer referencia a una hoja de estilo externa?
+b. <link rel="stylesheet" type="text/css" href="style.css">
+
+¿Qué significa CSS?
+a. Cascading Style Sheets
+
+¿Qué atributo HTML se usa para definir estilos en línea?
+a. style
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
