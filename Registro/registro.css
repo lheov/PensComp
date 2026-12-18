@@ -1,0 +1,156 @@
+
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #212422;
+    color: #ffffff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+
+header {
+    text-align: center;
+    padding-top: 60px;
+    padding-bottom: 20px;
+}
+
+header h1 {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+
+main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0 20px 40px;
+}
+
+/* Tarjeta formulario */
+.contenedor-formulario {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 400px;
+    padding: 28px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+    margin-bottom: 40px;
+}
+
+/* Organizando los campos del formulario */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+
+form input {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #d0d0d0;
+    border-radius: 6px;
+    font-size: 14px;
+    color: #333333;
+}
+
+
+form input:focus {
+    outline: none;
+    border-color: #007bff;
+}
+
+/* Botón  REGISTRAR */
+form button {
+    width: 100%;
+    padding: 12px;
+    background-color: #007bff;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    letter-spacing: 0.5px;
+}
+
+
+form button:hover {
+    background-color: #0062cc;
+}
+
+/* validación */
+.mensaje {
+    font-size: 13px;
+    text-align: center;
+    min-height: 18px;
+}
+
+.mensaje.error {
+    color: #d93025;
+}
+
+.mensaje.exito {
+    color: #188038;
+}
+
+/* Para los usuarios registrados */
+.contenedor-lista {
+    width: 100%;
+    max-width: 520px;
+    text-align: center;
+}
+
+.contenedor-lista h2 {
+    font-size: 20px;
+    margin-bottom: 18px;
+}
+
+
+#lista-usuarios {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Tarjeta para cada registrado */
+.item-usuario {
+    background-color: #ffffff;
+    color: #333333;
+    padding: 14px 20px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+}
+
+/* Botón de eliminar*/
+.btn-eliminar {
+    background: none;
+    border: none;
+    color: #e63946;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 2px 6px;
+}
+
+.btn-eliminar:hover {
+    color: #b71c1c;
+}
+
+
+footer {
+    background-color: #442121;
+    color: #3df912;
+    text-align: center;
+    padding: 14px 20px;
+    font-size: 12px;
+}
